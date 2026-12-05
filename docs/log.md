@@ -408,3 +408,5 @@
 - 2026-12-05 10:39 UTC | Google News | pah | [#Leatherhead : annual carol service at crematorium 10 December - WordPress.com](https://newleatherheadliving.wordpress.com/2026/12/03/leatherhead-annual-carol-service-at-crematorium-10-december/)
 - 2026-12-05 10:39 UTC | Google News | local | [Christmas tree collection service helps fund hospice - Woking News and Mail](https://www.wokingnewsandmail.co.uk/news/woking-sam-beare-hospice-977833)
 - 2026-12-05 10:39 UTC | Google News | sector | [Prospect Hospice joins call for urgent overhaul of end-of-life care - Swindon Advertiser](https://www.swindonadvertiser.co.uk/news/26788344.prospect-hospice-joins-call-end-of-life-care-reform/)
+- 2026-12-05 18:57 UTC | Google News | sector | [Santas abseil down Cheddar Gorge in aid of St Margaret's Hospice - BBC](https://www.bbc.co.uk/news/articles/c6wy4x0dg1w3o)
+- 2026-12-05 18:57 UTC | Google News | sector | [Find out how your donation to Wigan and Leigh Hospice can be doubled - Wigan Today](https://www.wigantoday.net/your-world/double-donation-wigan-leigh-hospice-9434538)
