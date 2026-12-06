@@ -410,3 +410,5 @@
 - 2026-12-05 10:39 UTC | Google News | sector | [Prospect Hospice joins call for urgent overhaul of end-of-life care - Swindon Advertiser](https://www.swindonadvertiser.co.uk/news/26788344.prospect-hospice-joins-call-end-of-life-care-reform/)
 - 2026-12-05 18:57 UTC | Google News | sector | [Santas abseil down Cheddar Gorge in aid of St Margaret's Hospice - BBC](https://www.bbc.co.uk/news/articles/c6wy4x0dg1w3o)
 - 2026-12-05 18:57 UTC | Google News | sector | [Find out how your donation to Wigan and Leigh Hospice can be doubled - Wigan Today](https://www.wigantoday.net/your-world/double-donation-wigan-leigh-hospice-9434538)
+- 2026-12-06 17:50 UTC | Google News | sector | [St Michael’s Hospice launches 24/7 home care service for Christmas - Basingstoke Gazette](https://www.basingstokegazette.co.uk/news/26790639.hospice-launches-24-7-home-care-service-christmas/)
+- 2026-12-06 17:50 UTC | Google News | sector | [In pictures: St Luke’s Hospice Christmas Market - The Star](https://www.thestar.co.uk/lifestyle/christmas/in-pictures-st-lukes-hospice-christmas-market-9488808)
