@@ -412,3 +412,4 @@
 - 2026-12-05 18:57 UTC | Google News | sector | [Find out how your donation to Wigan and Leigh Hospice can be doubled - Wigan Today](https://www.wigantoday.net/your-world/double-donation-wigan-leigh-hospice-9434538)
 - 2026-12-06 17:50 UTC | Google News | sector | [St Michael’s Hospice launches 24/7 home care service for Christmas - Basingstoke Gazette](https://www.basingstokegazette.co.uk/news/26790639.hospice-launches-24-7-home-care-service-christmas/)
 - 2026-12-06 17:50 UTC | Google News | sector | [In pictures: St Luke’s Hospice Christmas Market - The Star](https://www.thestar.co.uk/lifestyle/christmas/in-pictures-st-lukes-hospice-christmas-market-9488808)
+- 2026-12-07 00:11 UTC | Google News | sector | [Northern Ireland: Children's hospice to get extra £600,000 a year - BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9nUUhWcUROZEVybWdhdnhOSDhwN284MjY4eFR0RzJqNllCZjY1WE84c3UwLUZGcDBMQVBzQTdrbjNiSk9wYXRkN3c1d2ViUm9xMUFBdzFnSExNNXM?oc=5)
