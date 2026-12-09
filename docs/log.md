@@ -434,3 +434,4 @@
 - 2026-12-08 19:47 UTC | Google News | sector | [MPs urge Health Secretary to commit £112.5m to tackle "hospice funding crisis" and ease NHS pressure - Care Home Professional](https://www.carehomeprofessional.com/mps-health-secretary-hospice-crisis/)
 - 2026-12-08 19:47 UTC | Google News | sector | [Children’s Hospice Secures £603,000 Annual Funding Increase - 4ni](https://www.4ni.co.uk/northern-ireland-news/337934/children-s-hospice-secures-603-000-annual-funding-increase)
 - 2026-12-08 19:47 UTC | Google News | sector | [66 MPs Urge £112.5m Funding for Hospices - Wisevoter](https://wisevoter.com/world/uk/england/2026/12/08/mps-urge-112-5m-hospice-funding-england)
+- 2026-12-09 04:45 UTC | Google News | sector | [Hospice launches £150,000 Christmas appeal with donations doubled - The Comet](https://www.thecomet.net/news/26759119.garden-house-hospice-launches-christmas-appeal-match/)
