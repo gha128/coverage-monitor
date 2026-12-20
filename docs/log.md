@@ -514,3 +514,4 @@
 - 2026-12-19 10:44 UTC | Google News | sector | [Concern over hospice future cuts so deep | Coventry Telegraph - newspaper - Magzter](https://www.magzter.com/stories/newspaper/Coventry-Telegraph/CONCERN-OVER-HOSPICE-FUTURE-CUTS-SO-DEEP)
 - 2026-12-19 10:44 UTC | Google News | sector | [‘Spectacular’ Banbury Christmas Tractor Run raises almost £90,000 for Katharine House Hospice - Banbury Guardian](https://www.banburyguardian.co.uk/news/spectacular-banbury-christmas-tractor-run-raises-almost-ps90000-for-katharine-house-hospice-9516364)
 - 2026-12-19 15:53 UTC | Google News | sector | [Hospice UK CEO visits The Myton Hospices to see specialist care first-hand - eHospice](https://ehospice.com/?post_type=ukposts&p=153974)
+- 2026-12-20 08:05 UTC | Google News | sector | [A brighter future for hospice care? Rowcroft welcomes £500m pledge - Mid Devon Advertiser](https://www.middevonadvertiser.co.uk/news/rowcroft-hospice-982204)
