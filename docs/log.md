@@ -516,3 +516,4 @@
 - 2026-12-19 15:53 UTC | Google News | sector | [Hospice UK CEO visits The Myton Hospices to see specialist care first-hand - eHospice](https://ehospice.com/?post_type=ukposts&p=153974)
 - 2026-12-20 08:05 UTC | Google News | sector | [A brighter future for hospice care? Rowcroft welcomes £500m pledge - Mid Devon Advertiser](https://www.middevonadvertiser.co.uk/news/rowcroft-hospice-982204)
 - 2026-12-20 14:30 UTC | BBC London | sector | [Christmas dinner invite 'meant the world' to carer](https://www.bbc.co.uk/news/articles/c52e88ngj4ljo?at_medium=RSS&at_campaign=rss)
+- 2026-12-20 18:49 UTC | Google News | sector | ['I could be a daughter again': Family who were helped by hospice welcome government funding pledge - ITVX](https://www.itv.com/news/central/2026-12-20/family-who-used-hospice-care-care-for-react-to-governments-funding-pledge)
