@@ -517,3 +517,7 @@
 - 2026-12-20 08:05 UTC | Google News | sector | [A brighter future for hospice care? Rowcroft welcomes £500m pledge - Mid Devon Advertiser](https://www.middevonadvertiser.co.uk/news/rowcroft-hospice-982204)
 - 2026-12-20 14:30 UTC | BBC London | sector | [Christmas dinner invite 'meant the world' to carer](https://www.bbc.co.uk/news/articles/c52e88ngj4ljo?at_medium=RSS&at_campaign=rss)
 - 2026-12-20 18:49 UTC | Google News | sector | ['I could be a daughter again': Family who were helped by hospice welcome government funding pledge - ITVX](https://www.itv.com/news/central/2026-12-20/family-who-used-hospice-care-care-for-react-to-governments-funding-pledge)
+- 2026-12-21 01:33 UTC | Google News | sector | [£600k for children's hospice supports ambition for more beds, says chief - BBC](https://www.bbc.com/news/articles/cqrkg10km3m6o)
+- 2026-12-21 01:33 UTC | Google News | sector | [South West hospices saving NHS millions as MPs warn of a postcode lottery - Exmouth Journal](https://www.exmouthjournal.co.uk/news/26833770.south-west-mps-demand-fairer-funding-hospice-care/)
+- 2026-12-21 01:33 UTC | Google News | sector | [Health Minister announces major recurrent funding increase for NI Children’s Hospice - Belfast Live](https://www.belfastlive.co.uk/news/belfast-news/health-minister-announces-major-recurrent-35019139)
+- 2026-12-21 01:33 UTC | Google News | sector | [NI Children's Hospice to get £600,000 annual funding boost - AOL.com](https://www.aol.com/articles/ni-childrens-hospice-600-000-000449000.html)
