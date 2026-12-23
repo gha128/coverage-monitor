@@ -556,3 +556,4 @@
 - 2026-12-23 15:46 UTC | Radio Jackie | local | [The residents of Lower Morden Lane are once again diving into the Christmas spirit.](https://radiojackie.com/the-residents-of-lower-morden-lane-are-once-again-diving-into-the-christmas-spirit/)
 - 2026-12-23 15:46 UTC | Google News | sector | [Mountbatten welcomes £100m hospice funding but says next 15 months will be tough - OnTheWight](https://onthewight.com/mountbatten-welcomes-100m-hospice-funding-but-says-next-15-months-will-be-tough/)
 - 2026-12-23 15:46 UTC | Google News | sector | [MP will press Government for extra hospice funding - LincsOnline](https://www.lincsonline.co.uk/rutland/news/mp-will-press-government-for-extra-hospice-funding-9496923/)
+- 2026-12-23 21:18 UTC | Google News | sector | [Why Wales’s children’s hospices fear losing more than 30% of their public funding - Herald.Wales](https://herald.wales/national-news/health/ty-hafan-ty-gobaith-childrens-hospices-welsh-funding/)
