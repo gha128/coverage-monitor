@@ -564,3 +564,4 @@
 - 2026-12-25 01:50 UTC | Google News | sector | [Liverpool artist on how hospice mural ended up helping her grieve - BBC](https://www.bbc.com/news/articles/cv8e0zxx2dxeo)
 - 2026-12-25 01:50 UTC | Google News | sector | [Former Oxford hospice opened by Queen to become specialist autism research clinic - This Is Oxfordshire](https://www.thisisoxfordshire.co.uk/news/26838463.oxford-hospice-opened-queen-elizabeth-ii-become-research-clinic/)
 - 2026-12-25 08:58 UTC | Google News | sector | [Charity ball raises £32,000 for Hampshire hospice in single evening - Daily Echo](https://www.dailyecho.co.uk/news/26842724.charity-ball-near-winchester-raises-32-000-hospice/)
+- 2026-12-25 16:33 UTC | Google News | sector | [A taste of the grape -- all for the benefit of hospice - Cecil Daily](https://www.cecildaily.com/news/local_news/a-taste-of-the-grape----all-for-the-benefit-of-hospice/article_d7916a36-0662-11e1-aa5b-001cc4c002e0.html)
