@@ -574,3 +574,4 @@
 - 2026-12-27 09:26 UTC | Google News | pah | [Mole Valley : fly tipping in car parks and outside charity shops continues - WordPress.com](https://newleatherheadliving.wordpress.com/2026/12/27/mole-valley-fly-tipping-in-car-parks-and-outside-charity-shops-continues/)
 - 2026-12-27 21:00 UTC | Google News | sector | [St Helena Hospice hails £100m boost as 'best news in years' - Colchester Gazette](https://www.gazette-news.co.uk/news/26834744.st-helena-hospice-welcomes-100m-annual-funding-boost/)
 - 2026-12-28 08:03 UTC | Google News | sector | [Support urged for Cumbrian hospices to tackle 'huge funding challenges' - News & Star](https://www.newsandstar.co.uk/news/26809545.cumbria-hospices-need-help-huge-funding-challenges/)
+- 2026-12-28 18:58 UTC | Google News | sector | [Hospice users say service has helped them ‘come to terms’ with illness - Wisbech Standard](https://www.wisbechstandard.co.uk/news/26836165.arthur-rank-hospice-helps-users-come-terms-illness/)
