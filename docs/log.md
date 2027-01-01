@@ -592,3 +592,4 @@
 - 2026-12-31 15:45 UTC | Google News | sector | [“Hospice care is not a luxury” - Sheffield hospice celebrates announcement of £100 million investment from PM - The Star](https://www.thestar.co.uk/health/hospice-care-is-not-a-luxury-sheffield-hospice-celebrates-announcement-of-ps100-million-investment-from-pm-9514471)
 - 2026-12-31 15:45 UTC | Google News | sector | [St Wilfrid’s Hospice runs successful weaving pilot sessions - Bournefree Live](https://bournefreelive.co.uk/st-wilfrids-hospice-runs-successful-weaving-pilot-sessions/)
 - 2026-12-31 15:45 UTC | Google News | sector | [St Wilfrid’s Hospice team invited to Princess Catherine’s Christmas carol service - Bournefree Live](https://bournefreelive.co.uk/st-wilfrids-hospice-team-invited-to-princess-catherines-christmas-carol-service/)
+- 2027-01-01 02:43 UTC | Google News | sector | [What it's like to work as a hospice nurse over Christmas - BBC](https://www.bbc.com/news/articles/cx8ddjvyreg5o)
