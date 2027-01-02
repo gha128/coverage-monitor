@@ -600,3 +600,4 @@
 - 2027-01-01 10:18 UTC | Google News | sector | [Dermot O'Leary wins £10k for St Helena Hospice on BBC Christmas special - Southend Echo](https://www.echo-news.co.uk/news/26849467.dermot-oleary-raises-10k-colchester-hospice-bbc/)
 - 2027-01-01 18:32 UTC | Google News | sector | [Willen Hospice asks local NHS for more funding from April - Business MK](https://businessmk.co.uk/articles/charity/willen-hospice-local-nhs-funding-april-2027/)
 - 2027-01-01 18:32 UTC | Google News | sector | [Corby business gives the gift of a cuddle this Christmas with £15,000 hospice donation - Northants Life](https://www.northantslife.co.uk/corby-business-gives-the-gift-of-a-cuddle-this-christmas-with-15000-hospice-donation/)
+- 2027-01-02 00:11 UTC | Google News | sector | [Pretty in Pink Continues Its Support Of CK Hospice - CKXS FM](https://ckxsfm.com/pretty-in-pink-continues-its-support-of-ck-hospice/)
